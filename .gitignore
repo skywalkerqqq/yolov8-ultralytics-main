@@ -163,3 +163,6 @@ Yolo V8/
 
 # Runtime logs
 *.log
+
+# Upstream CI/CLA/Docker workflows (not used in this personal study copy)
+.github/workflows/
